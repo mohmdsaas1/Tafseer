@@ -1,0 +1,24 @@
+{
+  "name": "محاضرات رمضانية - تفسير القرآن",
+  "short_name": "تفسير القرآن",
+  "description": "تطبيق تفسير محاضرات رمضانية للقرآن الكريم",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
